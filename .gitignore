@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# База данных и модель (генерируются локально)
+wine.db
+model.pkl
+
+# Настройки VS Code
+.vscode/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+wine.db-*
+.model-*.tmp
+.pytest_cache/

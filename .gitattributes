@@ -1,0 +1,4 @@
+* text=auto
+*.bat text eol=crlf
+run.txt text eol=crlf
+demo.txt text eol=crlf
